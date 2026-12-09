@@ -99,6 +99,7 @@ GenericName[sv]=Webbläsare
 GenericName[tr]=Tarayıcı
 GenericName[uk]=Браузер
 GenericName[zh_CN]=浏览器
+GenericName[zh_TW]=瀏覽器
 Categories=Qt;KDE;Network;WebBrowser;
 Keywords=program;software;Internet;
 Keywords[ar]=برنامج;تطبيق;إنترنت;
