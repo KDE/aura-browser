@@ -68,6 +68,7 @@ Comment[sv]=Bläddra på webben
 Comment[tr]=Web’de gezinin
 Comment[uk]=Перегляд інтернету
 Comment[zh_CN]=浏览网页
+Comment[zh_TW]=瀏覽網路
 MimeType=@DesktopMimeType@
 Exec=@DesktopExec@
 Icon=org.kde.aura-browser
