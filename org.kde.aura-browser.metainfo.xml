@@ -40,6 +40,7 @@
   <name xml:lang="tr">Aura Tarayıcı</name>
   <name xml:lang="ug">Aura كۆرگۈ</name>
   <name xml:lang="uk">Браузер Aura</name>
+  <name xml:lang="zh-CN">Aura 浏览器</name>
   <name xml:lang="zh-TW">Aura 瀏覽器</name>
   <summary>Browse the web from your couch</summary>
   <summary xml:lang="ar">تصفح الإنترنت وأنت على أريكتك</summary>
@@ -65,6 +66,7 @@
   <summary xml:lang="sr-ijekavianlatin">Pregledajte veb sa svog kauča</summary>
   <summary xml:lang="tr">Web’e kanepenizden göz atın</summary>
   <summary xml:lang="uk">Перегляд інтернету з вашого дивана</summary>
+  <summary xml:lang="zh-CN">在沙发上畅游网络</summary>
   <summary xml:lang="zh-TW">在沙發上瀏覽網路</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-or-later</project_license>
@@ -116,6 +118,7 @@
     <p xml:lang="sv">Webbläsare med en fullständigt uppslukande storbildsupplevelse som låter dig navigera på den världsomspännande webben genom att bara använda en fjärrkontroll</p>
     <p xml:lang="tr">Tümüyle içine dalınmış bir Büyükekran deneyimi için bir tarayıcı. İnterneti, yalnızca uzaktan kumandanızı kullanarak gezmenizi sağlar</p>
     <p xml:lang="uk">Браузер для повного занурення у Big Screen, за допомогою якого ви зможете подорожувати сторінками інтернету, користуючись лише пультом керування</p>
+    <p xml:lang="zh-CN">专为全沉浸式大屏体验打造的浏览器，让您仅使用遥控器即可畅游互联网</p>
     <p xml:lang="zh-TW">大螢幕用的瀏覽器，提供在大螢幕上的沉浸體驗，讓您透過您的遙控器瀏覽網際網路</p>
   </description>
   <project_group>KDE</project_group>
@@ -170,6 +173,7 @@
       <caption xml:lang="tr">Aura Tarayıcı</caption>
       <caption xml:lang="ug">Aura كۆرگۈ</caption>
       <caption xml:lang="uk">Браузер Aura</caption>
+      <caption xml:lang="zh-CN">Aura 浏览器</caption>
       <caption xml:lang="zh-TW">Aura 瀏覽器</caption>
       <image>https://cdn.kde.org/screenshots/aura-browser/aura-browser.png</image>
     </screenshot>
